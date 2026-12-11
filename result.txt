@@ -1,10 +1,10 @@
 --- Portfolio Performance Summary ---
-Report Generated On: 2026-12-11 02:11:20
+Report Generated On: 2026-12-12 03:18:47
 
-📊 Motilal Oswal Portfolio % Change: -1.00%
+📊 Motilal Oswal Portfolio % Change: -0.08%
 
-📊 Quant Small Cap Portfolio % Change: -0.69%
+📊 Quant Small Cap Portfolio % Change: -0.04%
   Issues:
     - Sequent Scientific (SEQUENT.NS): missing price data
 
-📊 PPFAS Portfolio % Change: -0.46%
+📊 PPFAS Portfolio % Change: 0.89%
