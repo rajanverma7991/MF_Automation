@@ -1,5 +1,5 @@
 --- Portfolio Performance Summary ---
-Report Generated On: 2026-12-24 17:42:56
+Report Generated On: 2026-12-25 17:29:49
 
 📊 Motilal Oswal Portfolio % Change: -1.32%
 
@@ -7,4 +7,4 @@ Report Generated On: 2026-12-24 17:42:56
   Issues:
     - Sequent Scientific (SEQUENT.NS): missing price data
 
-📊 PPFAS Portfolio % Change: -0.63%
+📊 PPFAS Portfolio % Change: -0.52%
