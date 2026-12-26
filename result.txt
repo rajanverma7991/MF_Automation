@@ -1,10 +1,79 @@
 --- Portfolio Performance Summary ---
-Report Generated On: 2026-12-25 17:29:49
+Report Generated On: 2026-12-26 17:01:16
 
-📊 Motilal Oswal Portfolio % Change: -1.32%
-
-📊 Quant Small Cap Portfolio % Change: 0.06%
+⚠️ Motilal Oswal: Could not compute weighted average.
   Issues:
-    - Sequent Scientific (SEQUENT.NS): missing price data
+    - Coforge (COFORGE.NS): missing price data
+    - Persistent Systems (PERSISTENT.NS): missing price data
+    - Kalyan Jewellers (KALYANKJIL.NS): missing price data
+    - Polycab India (POLYCAB.NS): missing price data
+    - Bharti Hexacom (BHARTIHEXA.NS): missing price data
+    - Dixon Technologies (DIXON.NS): missing price data
+    - Trent (TRENT.NS): missing price data
+    - One 97 Communications (PAYTM.NS): missing price data
+    - Max Healthcare (MAXHEALTH.NS): missing price data
+    - KEI Industries (KEI.NS): missing price data
+    - ABB India (ABB.NS): missing price data
+    - KPIT Technologies (KPITTECH.NS): missing price data
+    - Tube Investments (TIINDIA.NS): missing price data
+    - Indian Hotels (INDHOTEL.NS): missing price data
+    - Jindal Steel (JINDALSTEL.NS): missing price data
+    - Prestige Estates (PRESTIGE.NS): missing price data
+    - Mazagon Dock (MAZDOCK.NS): missing price data
+    - Balkrishna Industries (BALKRISIND.NS): missing price data
+    - Phoenix Mills (PHOENIXLTD.NS): missing price data
+    - Supreme Industries (SUPREMEIND.NS): missing price data
+    - Mankind Pharma (MANKIND.NS): missing price data
 
-📊 PPFAS Portfolio % Change: -0.52%
+⚠️ Quant Small Cap: Could not compute weighted average.
+  Issues:
+    - Reliance Industries (RELIANCE.NS): missing price data
+    - Jio Financial Services (JIOFIN.NS): missing price data
+    - Aegis Logistics (AEGISLOG.NS): missing price data
+    - Bikaji Foods (BIKAJI.NS): missing price data
+    - RBL Bank (RBLBANK.NS): missing price data
+    - Poly Medicure (POLYMED.NS): missing price data
+    - HFCL (HFCL.NS): missing price data
+    - Sun TV Network (SUNTV.NS): missing price data
+    - Adani Enterprises (ADANIENT.NS): missing price data
+    - Adani Power (ADANIPOWER.NS): missing price data
+    - Aster DM Healthcare (ASTERDM.NS): missing price data
+    - Bayer Cropscience (BAYERCROP.NS): missing price data
+    - Arvind Ltd (ARVIND.NS): missing price data
+    - Pfizer Ltd (PFIZER.NS): missing price data
+    - NBCC (India) (NBCC.NS): missing price data
+    - Sequent Scientific (SEQUENT.NS): missing price data
+    - Anand Rathi Wealth (ANANDRATHI.NS): missing price data
+    - Welspun Corp (WELCORP.NS): missing price data
+    - Minda Corporation (MINDACORP.NS): missing price data
+    - NCC Ltd (NCC.NS): missing price data
+    - Jubilant Life Sciences (JUBLINGREA.NS): missing price data
+    - Welspun Enterprises (WELENT.NS): missing price data
+    - Keystone Realtors (RUSTOMJEE.NS): missing price data
+    - Just Dial (JUSTDIAL.NS): missing price data
+
+⚠️ PPFAS: Could not compute weighted average.
+  Issues:
+    - HDFC Bank (HDFCBANK.NS): missing price data
+    - Bajaj Holdings (BAJAJHLDNG.BO): missing price data
+    - Coal India (COALINDIA.NS): missing price data
+    - Power Grid (POWERGRID.NS): missing price data
+    - ICICI Bank (ICICIBANK.NS): missing price data
+    - ITC (ITC.NS): missing price data
+    - Kotak Mahindra Bank (KOTAKBANK.NS): missing price data
+    - Maruti Suzuki (MARUTI.NS): missing price data
+    - Mahindra & Mahindra (M&M.NS): missing price data
+    - Facebook (META): missing price data
+    - Axis Bank (AXISBANK.NS): missing price data
+    - HCL Technologies (HCLTECH.NS): missing price data
+    - Microsoft (MSFT): missing price data
+    - Alphabet (GOOGL): missing price data
+    - Amazon (AMZN): missing price data
+    - Bharti Airtel (BHARTIARTL.NS): missing price data
+    - Infosys (INFY.NS): missing price data
+    - Zydus Lifesciences (ZYDUSLIFE.NS): missing price data
+    - Cipla (CIPLA.NS): missing price data
+    - Dr. Reddy's (DRREDDY.NS): missing price data
+    - Balkrishna Industries (BALKRISIND.NS): missing price data
+    - Reliance Industries (RELIANCE.NS): missing price data
+    - Indian Energy Exchange (IEX.NS): missing price data
